@@ -36,8 +36,11 @@ A powerful browser extension designed to enhance your AI interactions with well-
 2. Click "Add to Chrome/Edge"
 3. Start generating better AI prompts!
 
+WATCH THIS YOUTUBE VIDEO ON HOW TO INSTALL THIS EXTENSION FOR FREE: https://youtu.be/t82qdRW-o0g
+
 ## 🔽 Download Extension
 [Download ZIP from GitHub Releases](https://github.com/Shaunish123/Prompt-Generator-Extension/releases/latest)
+
 
 After downloading, unzip it and:
 1. Open Chrome or Edge.
